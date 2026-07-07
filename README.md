@@ -66,17 +66,22 @@ Food-Delivery-Database-SQL/
 
 ---
 
-## 📸 Screenshots
+# 📸 Screenshots
 
-Add screenshots of:
+### Customers Table
+![Customers Table](screenshots/customers_table.png)
 
-- Tables
-- Sample Data
-- Query Results
+### Restaurants Table
+![Restaurants Table](screenshots/restaurants_table.png)
 
-inside the screenshots folder.
+### Orders Table
+![Orders Table](screenshots/orders_table.png)
 
----
+### INNER JOIN Result
+![INNER JOIN Result](screenshots/inner_join_result.png)
+
+### Revenue Analysis
+![Revenue Analysis](screenshots/revenue_analysis.png)
 
 ## 👨‍💻 Author
 
